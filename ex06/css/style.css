@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Nền trang màu kem ấm */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FAF3E0;
+  font-family: "Times New Roman", Times, serif;
+  padding: 24px;
+}
+
+.khung-trang {
+  width: 100%;
+  max-width: 820px;
+}
+
+/* Tiêu đề chính màu cam đậm, căn giữa */
+.khung-trang h1 {
+  color: #E65100;
+  font-size: 26px;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+/* Bố cục 2 cột bằng CSS Grid */
+.bo-cuc {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.cot-anh img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Bảng dữ liệu gộp viền và đổ bóng nhẹ */
+table {
+  width: 100%;
+  background-color: #FFFFFF;
+  border-collapse: collapse;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  font-size: 16px;
+}
+
+/* Hàng tiêu đề bảng (<thead>) */
+thead th {
+  background-color: #E65100;
+  color: #FFFFFF;
+  font-weight: bold;
+  padding: 9px 12px;
+}
+
+/* Các ô dữ liệu trong <tbody> ngăn cách bởi đường kẻ ngang mảnh */
+tbody td {
+  padding: 9px 12px;
+  color: #222222;
+  border-bottom: 1px solid #E0D6C2;
+}
+
+/* Dòng lẻ nền trắng, dòng chẵn nền kem nhạt */
+tbody tr:nth-child(odd) {
+  background-color: #FFFFFF;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #FDF8EF;
+}
+
+/* Cột STT rộng 60px, căn giữa; cột Tên món ăn căn trái */
+.cot-stt {
+  width: 60px;
+  text-align: center;
+}
+
+.cot-ten {
+  text-align: left;
+}
+
+/* Thích ứng màn hình nhỏ */
+@media (max-width: 620px) {
+  .bo-cuc {
+    grid-template-columns: 1fr;
+  }
+
+  .cot-anh img {
+    max-width: 220px;
+    margin: 0 auto;
+  }
+}
