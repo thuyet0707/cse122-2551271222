@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Cuộn mượt khi bấm liên kết neo nội bộ */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f2f4f7;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+  padding: 20px;
+}
+
+.khung-cong-thong-tin {
+  max-width: 960px;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  border: 1px solid #d9e2ec;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+/* Tiêu đề cổng thông tin */
+.tieu-de-trang {
+  padding: 16px 24px;
+  border-bottom: 1px solid #d9e2ec;
+  background-color: #f8fafc;
+}
+
+.tieu-de-trang h1 {
+  color: #1668C1;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Bố cục Sidebar Menu + Nội dung chính (210px 1fr) */
+.bo-cuc-chinh {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  min-height: 600px;
+}
+
+/* Menu dọc bên trái (<nav>) */
+.menu-chuyen-muc {
+  background-color: #eef3f8;
+  border-right: 1px solid #d9e2ec;
+  padding: 16px 14px;
+}
+
+.nhan-menu {
+  font-size: 12px;
+  font-weight: bold;
+  color: #64748b;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+.menu-chuyen-muc ul {
+  list-style: none;
+}
+
+.menu-chuyen-muc li {
+  margin-bottom: 8px;
+}
+
+.menu-chuyen-muc a {
+  text-decoration: none;
+  color: #1668C1;
+  font-size: 14px;
+  font-weight: bold;
+  display: block;
+  padding: 4px 6px;
+  border-radius: 4px;
+}
+
+.menu-chuyen-muc a:hover {
+  background-color: #dbeafe;
+  text-decoration: underline;
+}
+
+/* Vùng nội dung chính (<main>) */
+.noi-dung-chinh {
+  padding: 18px 22px;
+}
+
+.chuyen-muc {
+  margin-bottom: 24px;
+}
+
+/* Thanh tiêu đề chuyên mục nền xanh #1668C1 chữ trắng */
+.thanh-chuyen-muc {
+  background-color: #1668C1;
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: bold;
+  padding: 6px 12px;
+  margin-bottom: 14px;
+}
+
+/* Lưới bài viết kèm ảnh thu nhỏ rộng 140px bên phải */
+.bai-ngan {
+  display: grid;
+  grid-template-columns: 1fr 140px;
+  gap: 16px;
+  align-items: start;
+  padding: 10px 0;
+  border-bottom: 1px dashed #cbd5e1;
+}
+
+.bai-ngan.khong-anh {
+  grid-template-columns: 1fr;
+}
+
+.tom-tat h3 {
+  color: #1668C1;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.tom-tat p {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #334155;
+  text-align: justify;
+}
+
+.bai-ngan img {
+  width: 140px;
+  height: 95px;
+  object-fit: cover;
+  border: 1px solid #cbd5e1;
+  display: block;
+}
+
+/* Liên kết Về đầu trang ở cuối chuyên mục */
+.ve-dau-trang {
+  text-align: right;
+  margin-top: 8px;
+}
+
+.ve-dau-trang a {
+  font-size: 12.5px;
+  color: #1668C1;
+  text-decoration: none;
+}
+
+.ve-dau-trang a:hover {
+  text-decoration: underline;
+}
+
+/* Thích ứng màn hình nhỏ */
+@media (max-width: 720px) {
+  .bo-cuc-chinh {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-chuyen-muc {
+    border-right: none;
+    border-bottom: 1px solid #d9e2ec;
+  }
+
+  .bai-ngan {
+    grid-template-columns: 1fr;
+  }
+}
