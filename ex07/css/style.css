@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f4f4;
+  font-family: "Times New Roman", Times, serif;
+  padding: 24px;
+}
+
+/* Khung trang rộng 860px, nền trắng, đổ bóng */
+.khung-km {
+  width: 100%;
+  max-width: 860px;
+  background-color: #FFFFFF;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+/* Dải tiêu đề chính (<header>) */
+header {
+  background-color: #C8102E;
+  color: #FFFFFF;
+  padding: 14px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Dải tiêu đề phụ (.dai-phu) */
+.dai-phu {
+  background-color: #FBE3E8;
+  color: #C8102E;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 7px;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+/* Bố cục 2 cột có đường kẻ phân cách dọc ở giữa bằng CSS Grid */
+.phan-than {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  gap: 20px;
+  padding: 22px 24px;
+  background-color: #fbf7f7;
+}
+
+/* Đường kẻ dọc màu hồng/xám nhạt ở cột giữa 1px */
+.duong-ke-doc {
+  background-color: #e0b4bc;
+  width: 1px;
+  height: 100%;
+}
+
+/* Ảnh sản phẩm nổi góc phải trên của cột 1 */
+.anh-sp {
+  width: 135px;
+  float: right;
+  margin: 0 0 10px 14px;
+  border: 1px solid #e6c6cc;
+}
+
+.muc {
+  margin-bottom: 16px;
+}
+
+.muc:last-child {
+  margin-bottom: 0;
+}
+
+/* Tiêu đề từng mục kèm ô vuông hồng nhỏ phía trước */
+.muc h2 {
+  color: #C8102E;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.muc h2::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background-color: #FBE3E8;
+  border: 1px solid #C8102E;
+  flex-shrink: 0;
+}
+
+/* Danh sách nội dung */
+.muc ul {
+  padding-left: 18px;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #222222;
+}
+
+.muc li {
+  margin-bottom: 6px;
+  text-align: justify;
+}
+
+/* Thích ứng màn hình nhỏ */
+@media (max-width: 680px) {
+  .phan-than {
+    grid-template-columns: 1fr;
+  }
+
+  .duong-ke-doc {
+    display: none;
+  }
+}
