@@ -2,3 +2,4 @@
 - **Sinh viên:** Trần Văn Thuyết - Lớp 67ANM1
 - **Mã sinh viên:** 2551271222
 - **Video thuyết trình Bài 01 (ex01):** https://www.youtube.com/watch?v=elcOB0LWz-Y&list=PLQ5MUHV-LsSY&index=1
+- **Video thuyết trình Bài 02 (ex02):** https://www.youtube.com/watch?v=9VreAb3DA-U&list=PLQ5MUHV-LsSY&index=2
