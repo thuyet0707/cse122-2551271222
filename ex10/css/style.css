@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #eef3f2;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 24px;
+}
+
+/* Khung thẻ Form: rộng 660px, bo góc 12px, nền trắng, đổ bóng */
+.the-form {
+  width: 100%;
+  max-width: 660px;
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.12);
+}
+
+/* Đầu thẻ Form (<header>) */
+header {
+  background-color: #0f766e;
+  color: #FFFFFF;
+  padding: 20px 26px;
+}
+
+header h1 {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+header p {
+  font-size: 14px;
+  color: #ccfbf1;
+}
+
+/* Thân biểu mẫu */
+.noi-dung-form {
+  padding: 24px 26px;
+}
+
+/* Hàng 2 cột bằng CSS Grid (1fr 1fr, gap 16px) */
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.nhom-nhap {
+  margin-bottom: 16px;
+}
+
+.nhom-nhap label {
+  display: block;
+  font-size: 13.5px;
+  font-weight: bold;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+.nhom-nhap input,
+.nhom-nhap select,
+.nhom-nhap textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #1e293b;
+  background-color: #FFFFFF;
+  transition: border-color 0.2s;
+}
+
+.nhom-nhap input:focus,
+.nhom-nhap select:focus,
+.nhom-nhap textarea:focus {
+  outline: none;
+  border-color: #0f766e;
+}
+
+/* Hàng 4: Hộp kiểm checkbox */
+.dong-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 13.5px;
+  color: #334155;
+}
+
+.dong-checkbox input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #0f766e;
+  cursor: pointer;
+}
+
+.dong-checkbox label {
+  cursor: pointer;
+}
+
+/* Hàng 5: Hai nút bấm */
+.nhom-nut {
+  display: flex;
+  gap: 12px;
+}
+
+.nhom-nut button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.nut-gui {
+  background-color: #0f766e;
+  color: #FFFFFF;
+}
+
+.nut-gui:hover {
+  background-color: #115e59;
+}
+
+.nut-nhap-lai {
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+.nut-nhap-lai:hover {
+  background-color: #cbd5e1;
+}
+
+/* Thích ứng màn hình nhỏ */
+@media (max-width: 560px) {
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
