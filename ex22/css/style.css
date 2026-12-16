@@ -1,0 +1,131 @@
+/* ---------- Bảng màu: chế độ Sáng ---------- */
+:root {
+    --nen: #ffffff;
+    --chu: #0f172a;
+    --the: #f1f5f9;
+    --vien: #e2e8f0;
+    --nhan: #2563eb;
+}
+
+/* ---------- Ghi đè: chế độ Tối ---------- */
+body.toi {
+    --nen: #0f172a;
+    --chu: #e2e8f0;
+    --the: #1e293b;
+    --vien: #334155;
+    --nhan: #60a5fa;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 0 0 28px;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--nen);
+    color: var(--chu);
+    transition: background 0.35s ease, color 0.35s ease;
+}
+
+/* ---------- Thanh đầu trang ---------- */
+.thanh-dau {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 26px;
+    background: var(--the);
+    border-bottom: 1px solid var(--vien);
+    transition: background 0.35s ease, border-color 0.35s ease;
+}
+
+.tieu-de {
+    margin: 0;
+    font-size: 20px;
+    color: var(--chu);
+    transition: color 0.35s ease;
+}
+
+/* ---------- Nút gạt ---------- */
+.cong-gat {
+    position: relative;
+    width: 64px;
+    height: 32px;
+    padding: 0;
+    border: none;
+    border-radius: 999px;
+    background: var(--vien);
+    cursor: pointer;
+    transition: background 0.35s ease;
+}
+
+.cong-gat .cham {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.28);
+    transition: transform 0.32s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body.toi .cong-gat {
+    background: var(--nhan);
+}
+
+body.toi .cong-gat .cham {
+    transform: translateX(32px);
+}
+
+/* ---------- Nội dung ---------- */
+.noi-dung {
+    max-width: 760px;
+    margin: 26px auto 0;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.the {
+    padding: 18px 20px;
+    background: var(--the);
+    border: 1px solid var(--vien);
+    border-radius: 14px;
+    transition: background 0.35s ease, border-color 0.35s ease;
+}
+
+.the h2 {
+    margin: 0 0 8px;
+    font-size: 17px;
+    color: var(--nhan);
+    transition: color 0.35s ease;
+}
+
+.the p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.65;
+}
+
+.the code {
+    padding: 1px 5px;
+    font-size: 13px;
+    border-radius: 4px;
+    background: rgba(37, 99, 235, 0.12);
+    color: var(--nhan);
+}
+
+.trang-thai {
+    margin: 22px 0 0;
+    text-align: center;
+    font-size: 13.5px;
+    color: var(--chu);
+    opacity: 0.75;
+    transition: color 0.35s ease;
+}
