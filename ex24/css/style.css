@@ -1,0 +1,180 @@
+/* Bài 24 - Bảng giá dịch vụ 3 gói (Pricing Table) - CSS thuần */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 48px 20px;
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: #f4f5fb;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+/* ---------- Đầu trang ---------- */
+.dau-trang {
+    max-width: 1000px;
+    margin: 0 auto 38px;
+    text-align: center;
+}
+
+.dau-trang h1 {
+    margin: 0 0 10px;
+    font-size: 32px;
+    color: #111827;
+}
+
+.dau-trang p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 15px;
+}
+
+/* ---------- Lưới 3 cột ---------- */
+.bang-gia {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: stretch; /* ba thẻ cao bằng nhau */
+}
+
+/* ---------- Mỗi thẻ gói ---------- */
+.plan {
+    display: flex;
+    flex-direction: column; /* nút luôn nằm ở đáy */
+    padding: 28px 24px 24px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    box-shadow: 0 10px 26px rgba(17, 24, 39, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.plan:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 34px rgba(17, 24, 39, 0.12);
+}
+
+.nhan {
+    align-self: flex-start;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: #4b5563;
+    background: #f3f4f6;
+    border-radius: 999px;
+}
+
+.ten-goi {
+    margin: 14px 0 6px;
+    font-size: 22px;
+    color: #111827;
+}
+
+.gia {
+    margin: 0 0 18px;
+    font-size: 36px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.don-vi {
+    font-size: 15px;
+    font-weight: 600;
+    color: #6b7280;
+}
+
+/* Danh sách quyền lợi chiếm hết chỗ trống -> đẩy nút xuống đáy */
+.quyen-loi {
+    flex: 1;
+    margin: 0 0 22px;
+    padding: 0;
+    list-style: none;
+}
+
+.quyen-loi li {
+    position: relative;
+    padding: 6px 0 6px 26px;
+    font-size: 14px;
+    color: #374151;
+}
+
+.quyen-loi li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 6px;
+    color: #4f46e5;
+    font-weight: 700;
+}
+
+/* ---------- Nút ---------- */
+.nut {
+    display: block;
+    padding: 11px 18px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    color: #4f46e5;
+    background: #eef2ff;
+    border: 1px solid #c7d2fe;
+    border-radius: 9px;
+    transition: background 0.25s ease, color 0.25s ease;
+}
+
+.nut:hover {
+    background: #e0e7ff;
+}
+
+.nut-chinh {
+    color: #ffffff;
+    background: #4f46e5;
+    border-color: #4f46e5;
+}
+
+.nut-chinh:hover {
+    background: #4338ca;
+}
+
+/* ---------- Gói Pro nổi bật ---------- */
+.plan.hot {
+    border: 2px solid #4f46e5;
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(79, 70, 229, 0.22);
+}
+
+.plan.hot:hover {
+    transform: translateY(-14px);
+    box-shadow: 0 24px 44px rgba(79, 70, 229, 0.28);
+}
+
+.nhan-noi-bat {
+    color: #ffffff;
+    background: #4f46e5;
+}
+
+/* ---------- Màn hình hẹp ---------- */
+@media (max-width: 768px) {
+    body {
+        padding: 32px 16px;
+    }
+
+    .bang-gia {
+        grid-template-columns: 1fr; /* chuyển thành 1 cột */
+        gap: 18px;
+    }
+
+    .plan.hot {
+        transform: none; /* bỏ translateY của gói Pro */
+    }
+
+    .plan.hot:hover {
+        transform: translateY(-4px);
+    }
+}

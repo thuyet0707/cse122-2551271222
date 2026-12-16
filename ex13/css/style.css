@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 50px 16px;
+    min-height: 100vh;
+    background: #eef1f4;
+    font-family: "Times New Roman", Georgia, serif;
+}
+
+.khung-bai {
+    max-width: 560px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.tieu-de {
+    margin: 0 0 22px;
+    font-size: 22px;
+    font-weight: normal;
+    color: #37474f;
+    letter-spacing: 1px;
+}
+
+/* Khung đồng hồ nền đen, các chữ số là ảnh GIF */
+.khung-dong-ho {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 20px 24px;
+    background: #000000;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.khung-dong-ho img {
+    display: block;
+    width: 46px;
+    height: 78px;
+    image-rendering: pixelated;
+}
+
+.khung-dong-ho .hai-cham {
+    width: 18px;
+    height: 78px;
+}
+
+/* Thẻ lời chào theo giờ hệ thống */
+.loi-chao {
+    display: inline-block;
+    margin: 26px 0 0;
+    padding: 14px 30px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    font-size: 20px;
+    font-style: italic;
+    color: #c62828;
+}
+
+@media (max-width: 480px) {
+    .khung-dong-ho {
+        gap: 3px;
+        padding: 14px 10px;
+    }
+
+    .khung-dong-ho img {
+        width: 34px;
+        height: 58px;
+    }
+
+    .khung-dong-ho .hai-cham {
+        width: 14px;
+        height: 58px;
+    }
+}

@@ -1,0 +1,82 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 16px;
+    background: #fdf6ec;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    color: #333333;
+}
+
+.trang {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+/* Bố cục 2 cột: ảnh trái 300px - chữ phải */
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 26px;
+    align-items: start;
+}
+
+.cot-anh img {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+    /* Bóng đổ cho ảnh */
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+}
+
+/* Tiêu đề vàng đồng có bóng đổ nổi khối */
+.tieu-de {
+    margin: 0 0 16px;
+    font-size: 28px;
+    color: #c9a227;
+    text-shadow: 1px 1px 0 #7a5c00, 3px 3px 8px rgba(0, 0, 0, 0.45);
+}
+
+/* Khung nội dung viền nét đứt màu cam */
+.khung-noi-dung {
+    padding: 16px 18px;
+    border: 2px dashed #e07b00;
+    border-radius: 8px;
+    background: #fffdf8;
+}
+
+.khung-noi-dung p {
+    margin: 0 0 14px;
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.khung-noi-dung p:last-child {
+    margin-bottom: 0;
+}
+
+/* Tô nổi bật từ khóa địa danh */
+.diem-nhan {
+    padding: 1px 4px;
+    font-weight: bold;
+    color: #b3541e;
+    background: rgba(224, 123, 0, 0.14);
+    border-radius: 4px;
+}
+
+@media (max-width: 700px) {
+    .bo-cuc {
+        grid-template-columns: 1fr;
+    }
+
+    .cot-anh {
+        max-width: 320px;
+    }
+}

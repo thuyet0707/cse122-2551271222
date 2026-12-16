@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 20 - Phòng thí nghiệm hiệu ứng ảnh với CSS3 &amp; SVG Filter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Bộ lọc SVG tạo hiệu ứng gợn sóng -->
+    <svg class="bo-loc-an" width="0" height="0" aria-hidden="true">
+        <filter id="song">
+            <feTurbulence type="turbulence" baseFrequency="0.012 0.03" numOctaves="2" seed="3" result="turbulence">
+                <animate attributeName="baseFrequency" dur="14s" values="0.012 0.03;0.02 0.045;0.012 0.03" repeatCount="indefinite"/>
+            </feTurbulence>
+            <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="16" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+    </svg>
+
+    <main class="trang">
+        <h1 class="tieu-de">Phòng thí nghiệm hiệu ứng ảnh</h1>
+
+        <div class="khung-anh the-gray" id="khung-anh">
+            <img id="anh" src="images/hoahong.gif" alt="Hoa hồng">
+            <p class="chu-nghe-thuat">Special For You</p>
+        </div>
+
+        <div class="thanh-nut" id="thanh-nut">
+            <button type="button" class="nut-hieu-ung dang-chon" data-hieu-ung="gray">Gray</button>
+            <button type="button" class="nut-hieu-ung" data-hieu-ung="xray">Xray</button>
+            <button type="button" class="nut-hieu-ung" data-hieu-ung="invert">Invert</button>
+            <button type="button" class="nut-hieu-ung" data-hieu-ung="fliph">Flip H</button>
+            <button type="button" class="nut-hieu-ung" data-hieu-ung="flipv">FlipV</button>
+            <button type="button" class="nut-hieu-ung" data-hieu-ung="glow">Glow</button>
+            <button type="button" class="nut-hieu-ung" data-hieu-ung="shadow">Shadow</button>
+            <button type="button" class="nut-hieu-ung" data-hieu-ung="bold-shadow">Bold Shadow</button>
+            <button type="button" class="nut-hieu-ung" data-hieu-ung="dropshadow">DropShadow</button>
+            <button type="button" class="nut-hieu-ung" data-hieu-ung="blur">Blur</button>
+            <button type="button" class="nut-hieu-ung" data-hieu-ung="wave">Wave</button>
+            <button type="button" class="nut-hieu-ung" data-hieu-ung="mask">Mask</button>
+            <button type="button" class="nut-hieu-ung" data-hieu-ung="alpha">Alpha</button>
+        </div>
+    </main>
+
+    <script>
+const khungAnh = document.getElementById("khung-anh");
+const thanhNut = document.getElementById("thanh-nut");
+
+// Mặc định hiệu ứng Gray được chọn
+khungAnh.classList.add("the-gray");
+
+thanhNut.addEventListener("click", function (event) {
+    const nut = event.target.closest(".nut-hieu-ung");
+    if (!nut) {
+        return;
+    }
+
+    // Bỏ chọn toàn bộ nút rồi sáng màu nút vừa bấm
+    thanhNut.querySelectorAll(".nut-hieu-ung").forEach(function (item) {
+        item.classList.remove("dang-chon");
+    });
+    nut.classList.add("dang-chon");
+
+    // Gỡ hiệu ứng cũ, gắn hiệu ứng mới cho khung ảnh
+    Array.from(khungAnh.classList).forEach(function (ten) {
+        if (ten.indexOf("the-") === 0) {
+            khungAnh.classList.remove(ten);
+        }
+    });
+    khungAnh.classList.add("the-" + nut.dataset.hieuUng);
+});
+    </script>
+</body>
+</html>

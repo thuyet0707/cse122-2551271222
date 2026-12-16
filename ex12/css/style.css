@@ -1,0 +1,127 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 16px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    /* Ảnh nền lặp lại cho toàn trang */
+    background: #e9e6df url("../images/Nen.gif") repeat;
+    font-family: "Times New Roman", Georgia, serif;
+}
+
+/* Khung nền trắng mờ bao quanh tờ lịch */
+.khung-bai {
+    width: 420px;
+    max-width: 100%;
+    padding: 22px 24px 26px;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+}
+
+/* Tờ lịch bloc: 4 dòng thông tin căn giữa */
+.to-lich {
+    padding: 18px 12px 20px;
+    background: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    text-align: center;
+    line-height: 1.25;
+}
+
+.to-lich .nam {
+    font-size: 14px;
+    color: #c62828;
+    letter-spacing: 1px;
+}
+
+.to-lich .thang {
+    font-size: 18px;
+    color: #1565c0;
+}
+
+.to-lich .ngay {
+    font-size: 52px;
+    font-weight: bold;
+    color: #c62828;
+    line-height: 1.1;
+}
+
+.to-lich .thu {
+    font-size: 18px;
+    color: #1565c0;
+}
+
+/* Dòng lời chào theo buổi */
+.chao {
+    margin: 16px 0;
+    font-size: 17px;
+    font-style: italic;
+    color: #c62828;
+    text-align: center;
+}
+
+/* Biểu mẫu nhập ngày tháng năm */
+.bieu-mau {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 12px;
+    border: 2px solid #1565c0;
+    border-radius: 8px;
+}
+
+.nhom-o {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.nhom-o label {
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #444444;
+    text-align: center;
+}
+
+.nhom-o input {
+    width: 62px;
+    padding: 5px 6px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: #222222;
+    background: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+.nhom-o input:focus {
+    border-color: #1565c0;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(21, 101, 192, 0.15);
+}
+
+.nut-in {
+    padding: 9px 16px;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ffffff;
+    background: #1565c0;
+    border: none;
+    border-radius: 6px;
+    line-height: 1.2;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.nut-in:hover {
+    background: #0d47a1;
+}

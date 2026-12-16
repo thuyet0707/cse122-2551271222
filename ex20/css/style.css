@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 40px 16px;
+    background: #0f1113;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    color: #e5e7eb;
+}
+
+.trang {
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.tieu-de {
+    margin: 0 0 22px;
+    font-size: 22px;
+    font-weight: 500;
+    color: #f3f4f6;
+    letter-spacing: 0.5px;
+}
+
+/* Khung trưng bày ảnh */
+.khung-anh {
+    position: relative;
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 14px;
+    background: #1c2226;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.khung-anh img {
+    display: block;
+    width: 100%;
+    max-width: 430px;
+    margin: 0 auto;
+    border-radius: 8px;
+    transition: filter 0.4s ease, transform 0.4s ease, opacity 0.4s ease;
+}
+
+/* Chữ nghệ thuật ánh kim */
+.chu-nghe-thuat {
+    margin: 12px 0 4px;
+    font-size: 24px;
+    font-style: italic;
+    font-weight: bold;
+    letter-spacing: 1px;
+    background: linear-gradient(100deg, #7a5c00 0%, #ffe680 30%, #d4af37 50%, #fff3b0 70%, #a97c00 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+/* Thanh điều khiển 13 nút */
+.thanh-nut {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    max-width: 620px;
+    margin: 22px auto 0;
+}
+
+.nut-hieu-ung {
+    padding: 9px 15px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #d1d5db;
+    background: #2b3238;
+    border: 1px solid #3a434b;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.nut-hieu-ung:hover {
+    background: #37414a;
+}
+
+/* Nút đang chọn sáng màu xanh */
+.nut-hieu-ung.dang-chon {
+    color: #ffffff;
+    background: #0d6efd;
+    border-color: #0d6efd;
+}
+
+/* ---------- 13 hiệu ứng ---------- */
+.the-gray img { filter: grayscale(1); }
+
+.the-xray img { filter: invert(1) grayscale(1) contrast(1.35); }
+
+.the-invert img { filter: invert(1); }
+
+.the-fliph img { transform: scaleX(-1); }
+
+.the-flipv img { transform: scaleY(-1); }
+
+.the-glow img { filter: drop-shadow(0 0 10px #ffd24a) drop-shadow(0 0 24px #ff9f1c) brightness(1.08); }
+
+.the-shadow img { filter: drop-shadow(6px 6px 6px rgba(0, 0, 0, 0.85)); }
+
+.the-bold-shadow img { filter: drop-shadow(4px 4px 0 #000000) drop-shadow(8px 8px 0 rgba(0, 0, 0, 0.55)); }
+
+.the-dropshadow img { filter: drop-shadow(0 14px 18px rgba(0, 0, 0, 0.9)); }
+
+.the-blur img { filter: blur(3px); }
+
+.the-wave img { filter: url(#song); }
+
+.the-mask img {
+    -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 52%, rgba(0, 0, 0, 0.35) 68%, transparent 76%);
+    mask-image: radial-gradient(circle at 50% 50%, #000 52%, rgba(0, 0, 0, 0.35) 68%, transparent 76%);
+}
+
+.the-alpha img { opacity: 0.35; }
