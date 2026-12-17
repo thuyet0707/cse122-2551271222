@@ -40,3 +40,19 @@
         flex-wrap: wrap;
     }
 }
+
+/* Vòng focus rõ cho menu và nút */
+.sidebar .nav-link:focus-visible,
+.btn-solid:focus-visible {
+    outline: 3px solid oklch(0.8 0.15 90);
+    outline-offset: 2px;
+}
+
+/* Danh sách chương xếp dọc trên điện thoại cho dễ đọc */
+@media (max-width: 576px) {
+    .list-group-item {
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 0.5rem;
+    }
+}
