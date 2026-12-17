@@ -54,3 +54,16 @@
         height: 220px;
     }
 }
+
+/* Vòng focus rõ ràng cho nút điều khiển và tab */
+.btn-icon:focus-visible,
+.nav-link:focus-visible,
+.carousel-indicators button:focus-visible {
+    outline: 3px solid oklch(0.62 0.19 250 / 60%);
+    outline-offset: 2px;
+}
+
+/* Tab đang chọn có gạch chân cho dễ nhận biết */
+.tab-pane h5 {
+    margin-bottom: 0.75rem;
+}
