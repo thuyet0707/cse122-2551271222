@@ -39,3 +39,23 @@
 .dialog {
     max-width: min(32rem, calc(100vw - 2rem));
 }
+
+/* Hiển thị rõ vị trí focus khi dùng bàn phím */
+.btn-solid:focus-visible,
+.btn-close:focus-visible,
+summary:focus-visible {
+    outline: 3px solid oklch(0.62 0.19 250 / 60%);
+    outline-offset: 2px;
+}
+
+/* Màn hình nhỏ: giảm khoảng đệm cho gọn */
+@media (max-width: 576px) {
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .card-img-top {
+        height: 200px;
+    }
+}
