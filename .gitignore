@@ -1,0 +1,19 @@
+# Hệ điều hành / trình soạn thảo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Thư mục phụ thuộc và build
+node_modules/
+dist/
+build/
+.cache/
+
+# Trình soạn thảo
+.vscode/
+.idea/
+*.swp
+
+# Log và tệp tạm
+*.log
+*.tmp
