@@ -1,0 +1,25 @@
+/* Bài 29 — Bảng dữ liệu & Phân trang (Bootstrap 6) */
+
+/* Trang gọn trong khung, canh giữa */
+.container {
+    max-width: 1080px;
+}
+
+/* Bảng đọc thoáng hơn trên màn hình lớn */
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    white-space: nowrap;
+}
+
+/* Giữ cột trạng thái không bị bẻ dòng */
+.table td .badge {
+    white-space: nowrap;
+}
+
+/* Phân trang có khoảng cách với bảng */
+.pagination {
+    margin-top: 1.5rem;
+}

@@ -1,0 +1,56 @@
+/* Bài 28 — Carousel & Tabs (Bootstrap 6) */
+
+/* Khung nội dung gọn hơn container mặc định */
+.container {
+    max-width: 900px;
+}
+
+/* Ảnh trình chiếu cao 360px, cắt vừa khung */
+.carousel-item img {
+    height: 360px;
+    object-fit: cover;
+}
+
+/* Hàng nút điều khiển phủ trên ảnh: lùi — chỉ mục — tiến */
+.carousel-overlay-controls {
+    position: absolute;
+    inset: auto 0 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0 1rem 1rem;
+    pointer-events: none;
+}
+
+.carousel-overlay-controls > * {
+    pointer-events: auto;
+}
+
+/* Mũi tên vẽ bằng CSS cho gọn, không cần ảnh */
+.carousel-icon-prev,
+.carousel-icon-next {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel-icon-prev svg,
+.carousel-icon-next svg {
+    display: block;
+}
+
+/* Ba chấm chỉ mục nằm giữa hàng điều khiển */
+.carousel-overlay-controls .carousel-indicators {
+    position: static;
+    margin: 0;
+    flex: 1 1 auto;
+    justify-content: center;
+}
+
+/* Trên điện thoại thu nhỏ chiều cao ảnh cho cân */
+@media (max-width: 576px) {
+    .carousel-item img {
+        height: 220px;
+    }
+}

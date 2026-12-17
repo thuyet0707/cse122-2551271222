@@ -1,0 +1,42 @@
+/* Bài 30 — Admin Dashboard (Bootstrap 6) */
+
+/* Thanh bên rộng cố định, dính theo chiều cao màn hình */
+.sidebar {
+    width: 230px;
+    flex: 0 0 230px;
+    min-height: 100vh;
+}
+
+/* Thanh tiến độ mảnh 6px cho gọn */
+.progress {
+    height: 6px;
+    margin-top: 0.75rem;
+}
+
+/* Thẻ chỉ số cao bằng nhau */
+.card-body h3 {
+    line-height: 1.2;
+}
+
+/* Tiêu đề danh sách chương có khoảng thở */
+.card-header {
+    padding: 1rem 1.5rem;
+}
+
+.list-group-item {
+    padding: 1rem 1.5rem;
+}
+
+/* Màn hình hẹp: thanh bên chuyển lên trên, rộng 100% */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        flex-basis: auto;
+        min-height: auto;
+    }
+
+    .sidebar .nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}

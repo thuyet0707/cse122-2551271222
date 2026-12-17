@@ -1,0 +1,41 @@
+/* Bài 27 — Card, Dialog & Accordion (Bootstrap 6) */
+
+/* Ảnh trong thẻ cao cố định, cắt vừa khung */
+.card-img-top {
+    height: 175px;
+    object-fit: cover;
+}
+
+/* Thân thẻ là cột flex để nút luôn nằm sát đáy */
+.card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Tiêu đề thẻ gọn lại */
+.card-title {
+    margin-bottom: 0;
+}
+
+/* Biểu tượng chevron của accordion */
+.accordion-icon {
+    width: 1rem;
+    height: 1rem;
+    transition: transform 0.2s ease;
+}
+
+.accordion-item[open] .accordion-icon {
+    transform: rotate(180deg);
+}
+
+/* Nút trong hộp thoại canh phải cho gọn */
+.dialog-footer {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* Hộp thoại không rộng quá trên điện thoại */
+.dialog {
+    max-width: min(32rem, calc(100vw - 2rem));
+}
