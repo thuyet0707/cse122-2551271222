@@ -23,3 +23,16 @@
 .pagination {
     margin-top: 1.5rem;
 }
+
+/* Vòng focus cho liên kết phân trang */
+.page-link:focus-visible {
+    outline: 3px solid oklch(0.62 0.19 250 / 60%);
+    outline-offset: 2px;
+}
+
+/* Màn hình nhỏ: giảm cỡ chữ bảng để vừa khung cuộn ngang */
+@media (max-width: 576px) {
+    .table {
+        font-size: 0.875rem;
+    }
+}
