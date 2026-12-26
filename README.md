@@ -108,3 +108,17 @@ Các bài Bootstrap 6 cần kết nối Internet để nạp CSS/JS từ CDN
 
 - Email: 2551271222@e.tlu.edu.vn
 - GitHub: [thuyet0707](https://github.com/thuyet0707)
+
+
+
+
+   ## Xem quá trình :
+  ## Video Demo bài tập
+
+- **Video 1:** [Xem trên YouTube](https://www.youtube.com/watch?v=SFF_XrZ_0pg&list=PLQ5MUHV-LsSY&index=1)
+- **Video 2:** [Xem trên YouTube](https://www.youtube.com/watch?v=3OPzGmafkrI&list=PLQ5MUHV-LsSY&index=2)
+- **Video 3:** [Xem trên YouTube](https://www.youtube.com/watch?v=QknjxPWViCQ&list=PLQ5MUHV-LsSY&index=3)
+- **Video 4:** [Xem trên YouTube](https://www.youtube.com/watch?v=4DNVJiFjjmM&list=PLQ5MUHV-LsSY&index=4)
+- **Video 5:** [Xem trên YouTube](https://www.youtube.com/watch?v=fbw82inzFnQ&list=PLQ5MUHV-LsSY&index=5)
+- **Video 6:** [Xem trên YouTube](https://www.youtube.com/watch?v=9VreAb3DA-U&list=PLQ5MUHV-LsSY&index=6)
+- **Video 7:** [Xem trên YouTube](https://www.youtube.com/watch?v=elcOB0LWz-Y&list=PLQ5MUHV-LsSY&index=7)
