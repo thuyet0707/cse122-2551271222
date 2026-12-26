@@ -1,0 +1,11 @@
+{
+  "name": "cse122-2551271222",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bài tập thực hành CSE122 - Phát triển ứng dụng Web cơ bản (30 bài, HTML/CSS/JS + Bootstrap 6)",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "author": "Trần Văn Thuyết - 2551271222",
+  "license": "MIT"
+}
