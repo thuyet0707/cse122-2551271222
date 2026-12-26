@@ -1,3 +1,10 @@
+:root {
+  --color-1: #3f2d1b;
+  --color-2: #ffffff;
+  --color-3: #fed7aa;
+  --color-4: #c2410c;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -8,7 +15,7 @@ body {
     padding: 40px 16px;
     background: #fff7ed;
     font-family: "Segoe UI", Roboto, Arial, sans-serif;
-    color: #3f2d1b;
+    color: var(--color-1);
     display: flex;
     justify-content: center;
     align-items: flex-start;
@@ -17,8 +24,8 @@ body {
 .the-dk {
     width: 560px;
     max-width: 100%;
-    background: #FFFFFF;
-    border: 1px solid #fed7aa;
+    background: var(--color-2);
+    border: 1px solid var(--color-3);
     border-radius: 12px;
     padding: 28px 26px 30px;
     box-shadow: 0 8px 24px rgba(194, 65, 12, 0.08);
@@ -28,7 +35,7 @@ body {
     margin: 0 0 20px;
     font-size: 22px;
     text-align: center;
-    color: #c2410c;
+    color: var(--color-4);
 }
 
 .nhom {
@@ -47,9 +54,9 @@ body {
     width: 100%;
     padding: 11px 13px;
     font-size: 14px;
-    color: #3f2d1b;
-    background: #ffffff;
-    border: 2px solid #fed7aa;
+    color: var(--color-1);
+    background: var(--color-2);
+    border: 2px solid var(--color-3);
     border-radius: 8px;
     outline: none;
     transition: border-color 0.18s ease, background 0.18s ease;
@@ -66,7 +73,7 @@ input.loi {
 
 input.ok {
     border: 2px solid #16a34a;
-    background: #ffffff;
+    background: var(--color-2);
 }
 
 .tb {
@@ -89,8 +96,8 @@ input.ok {
     padding: 12px 16px;
     font-size: 15px;
     font-weight: 600;
-    color: #FFFFFF;
-    background: #c2410c;
+    color: var(--color-2);
+    background: var(--color-4);
     border: none;
     border-radius: 8px;
     cursor: pointer;
@@ -99,4 +106,32 @@ input.ok {
 
 .the-dk button[type="submit"]:hover {
     background: #9a3412;
+}
+
+/* Thích ứng màn hình nhỏ */
+@media (max-width: 640px) {
+  body { padding: 12px; }
+  h1 { font-size: 1.5rem; }
+  img { max-width: 100%; height: auto; }
+}
+
+/* Chế độ tối theo cài đặt hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  body { background-color: #121212; color: #e8e8e8; }
+  img { opacity: 0.92; }
+}
+
+/* Thông báo đăng ký thành công */
+.tb-thanh-cong {
+    margin: 4px 0 14px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    background: #dcfce7;
+    border: 1px solid #16a34a;
+    color: #166534;
+    font-size: 14px;
+}
+
+@media (max-width: 480px) {
+    .the-dk { padding: 20px 16px 22px; }
 }

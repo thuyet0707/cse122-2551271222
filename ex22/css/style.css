@@ -129,3 +129,16 @@ body.toi .cong-gat .cham {
     opacity: 0.75;
     transition: color 0.35s ease;
 }
+
+/* Thích ứng màn hình nhỏ */
+@media (max-width: 640px) {
+  body { padding: 12px; }
+  h1 { font-size: 1.5rem; }
+  img { max-width: 100%; height: auto; }
+}
+
+/* Chế độ tối theo cài đặt hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  body { background-color: #121212; color: #e8e8e8; }
+  img { opacity: 0.92; }
+}

@@ -1,3 +1,10 @@
+:root {
+  --color-1: #0d6efd;
+  --color-2: #000;
+  --color-3: #0f1113;
+  --color-4: #e5e7eb;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -6,9 +13,9 @@ body {
     margin: 0;
     min-height: 100vh;
     padding: 40px 16px;
-    background: #0f1113;
+    background: var(--color-3);
     font-family: "Segoe UI", Tahoma, Arial, sans-serif;
-    color: #e5e7eb;
+    color: var(--color-4);
 }
 
 .trang {
@@ -88,8 +95,8 @@ body {
 /* Nút đang chọn sáng màu xanh */
 .nut-hieu-ung.dang-chon {
     color: #ffffff;
-    background: #0d6efd;
-    border-color: #0d6efd;
+    background: var(--color-1);
+    border-color: var(--color-1);
 }
 
 /* ---------- 13 hiệu ứng ---------- */
@@ -107,7 +114,7 @@ body {
 
 .the-shadow img { filter: drop-shadow(6px 6px 6px rgba(0, 0, 0, 0.85)); }
 
-.the-bold-shadow img { filter: drop-shadow(4px 4px 0 #000000) drop-shadow(8px 8px 0 rgba(0, 0, 0, 0.55)); }
+.the-bold-shadow img { filter: drop-shadow(4px 4px 0 var(--color-2)000) drop-shadow(8px 8px 0 rgba(0, 0, 0, 0.55)); }
 
 .the-dropshadow img { filter: drop-shadow(0 14px 18px rgba(0, 0, 0, 0.9)); }
 
@@ -116,8 +123,21 @@ body {
 .the-wave img { filter: url(#song); }
 
 .the-mask img {
-    -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 52%, rgba(0, 0, 0, 0.35) 68%, transparent 76%);
-    mask-image: radial-gradient(circle at 50% 50%, #000 52%, rgba(0, 0, 0, 0.35) 68%, transparent 76%);
+    -webkit-mask-image: radial-gradient(circle at 50% 50%, var(--color-2) 52%, rgba(0, 0, 0, 0.35) 68%, transparent 76%);
+    mask-image: radial-gradient(circle at 50% 50%, var(--color-2) 52%, rgba(0, 0, 0, 0.35) 68%, transparent 76%);
 }
 
 .the-alpha img { opacity: 0.35; }
+
+/* Thích ứng màn hình nhỏ */
+@media (max-width: 640px) {
+  body { padding: 12px; }
+  h1 { font-size: 1.5rem; }
+  img { max-width: 100%; height: auto; }
+}
+
+/* Chế độ tối theo cài đặt hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  body { background-color: #121212; color: #e8e8e8; }
+  img { opacity: 0.92; }
+}

@@ -1,3 +1,10 @@
+:root {
+  --color-1: #eef1f4;
+  --color-2: #37474f;
+  --color-3: #000000;
+  --color-4: #ffffff;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -6,7 +13,7 @@ body {
     margin: 0;
     padding: 50px 16px;
     min-height: 100vh;
-    background: #eef1f4;
+    background: var(--color-1);
     font-family: "Times New Roman", Georgia, serif;
 }
 
@@ -20,7 +27,7 @@ body {
     margin: 0 0 22px;
     font-size: 22px;
     font-weight: normal;
-    color: #37474f;
+    color: var(--color-2);
     letter-spacing: 1px;
 }
 
@@ -31,7 +38,7 @@ body {
     justify-content: center;
     gap: 6px;
     padding: 20px 24px;
-    background: #000000;
+    background: var(--color-3);
     border-radius: 14px;
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
 }
@@ -53,7 +60,7 @@ body {
     display: inline-block;
     margin: 26px 0 0;
     padding: 14px 30px;
-    background: #ffffff;
+    background: var(--color-4);
     border-radius: 10px;
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
     font-size: 20px;
@@ -76,4 +83,10 @@ body {
         width: 14px;
         height: 58px;
     }
+}
+
+/* Chế độ tối theo cài đặt hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  body { background-color: #121212; color: #e8e8e8; }
+  img { opacity: 0.92; }
 }

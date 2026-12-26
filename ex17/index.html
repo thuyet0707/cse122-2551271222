@@ -7,36 +7,43 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <main>
+
+    <section>
     <form class="the-dk" id="frmDangKy" novalidate>
         <h1>Đăng ký tài khoản</h1>
 
         <div class="nhom">
             <label for="hoTen">Họ và tên</label>
             <input type="text" id="hoTen" name="hoTen" placeholder="Nguyễn Văn An" autocomplete="name">
-            <div class="tb" id="tbHoTen"></div>
+            <div class="tb" id="tbHoTen" aria-live="polite"></div>
         </div>
 
         <div class="nhom">
             <label for="email">Email</label>
-            <input type="text" id="email" name="email" placeholder="an.nv@tlu.edu.vn" autocomplete="email">
-            <div class="tb" id="tbEmail"></div>
+            <input type="email" id="email" name="email" placeholder="an.nv@tlu.edu.vn" autocomplete="email">
+            <div class="tb" id="tbEmail" aria-live="polite"></div>
         </div>
 
         <div class="nhom">
             <label for="matKhau">Mật khẩu</label>
             <input type="password" id="matKhau" name="matKhau" placeholder="Tối thiểu 6 ký tự" autocomplete="new-password">
-            <div class="tb" id="tbMatKhau"></div>
+            <div class="tb" id="tbMatKhau" aria-live="polite"></div>
         </div>
 
         <div class="nhom">
             <label for="xacNhan">Xác nhận mật khẩu</label>
             <input type="password" id="xacNhan" name="xacNhan" placeholder="Nhập lại mật khẩu" autocomplete="new-password">
-            <div class="tb" id="tbXacNhan"></div>
+            <div class="tb" id="tbXacNhan" aria-live="polite"></div>
         </div>
 
+        <p class="tb-thanh-cong" id="tbThanhCong" role="status" aria-live="polite" hidden></p>
         <button type="submit">Đăng ký</button>
     </form>
+    </section>
 
     <script src="js/script.js"></script>
+
+  </main>
 </body>
 </html>

@@ -1,3 +1,12 @@
+:root {
+  --color-1: #ffffff;
+  --color-2: #c62828;
+  --color-3: #eeeeee;
+  --color-4: #f4f4f4;
+  --mau-vang: #FFE082;
+  --mau-do-dam: #8E0000;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -5,14 +14,14 @@
 body {
     margin: 0;
     font-family: "Segoe UI", Roboto, Arial, sans-serif;
-    background: #f4f4f4;
+    background: var(--color-4);
     color: #222;
 }
 
 /* Bản đồ vùng grid — thay thế hoàn toàn <frameset> lỗi thời */
 .khung {
     display: grid;
-    grid-template-columns: 200px 1fr 220px;
+    grid-template-columns: 200px 1fr 160px;
     grid-template-areas:
         "banner banner banner"
         "menu   main   qc";
@@ -20,29 +29,29 @@ body {
     min-height: 100vh;
     max-width: 1280px;
     margin: 0 auto;
-    background: #ffffff;
+    background: var(--color-1);
 }
 
 /* ---------- Vùng 1: Banner ---------- */
-.banner {
+header.banner {
     grid-area: banner;
     display: flex;
     align-items: center;
     gap: 16px;
     padding: 14px 20px;
-    background-color: #C62828;
+    background-color: var(--color-2);
     background-image: url("../images/Nen_banner.jpg");
     background-size: cover;
     background-position: center;
     background-blend-mode: multiply;
-    color: #ffffff;
+    color: var(--color-1);
 }
 
 .banner .logo {
     width: 150px;
     height: 60px;
     object-fit: contain;
-    background: #ffffff;
+    background: var(--color-1);
     border-radius: 6px;
     padding: 4px 6px;
 }
@@ -58,8 +67,8 @@ body {
     grid-area: menu;
     width: 200px;
     padding: 14px 0;
-    background: linear-gradient(180deg, #C62828 0%, #8E0000 100%);
-    color: #ffffff;
+    background: linear-gradient(180deg, var(--color-2) 0%, #8E0000 100%);
+    color: var(--color-1);
 }
 
 .menu h2 {
@@ -82,7 +91,7 @@ body {
     padding: 10px 16px;
     font-size: 14px;
     line-height: 1.4;
-    color: #ffffff;
+    color: var(--color-1);
     text-decoration: none;
     border-bottom: 1px solid rgba(255, 255, 255, 0.15);
 }
@@ -96,13 +105,13 @@ body {
 .main {
     grid-area: main;
     padding: 18px 22px 30px;
-    background: #ffffff;
+    background: var(--color-1);
 }
 
 .tieu-de-main {
     margin: 0 0 14px;
     font-size: 18px;
-    color: #C62828;
+    color: var(--color-2);
 }
 
 .thanh-muc {
@@ -111,15 +120,15 @@ body {
     gap: 26px;
     padding: 10px 16px;
     margin-bottom: 18px;
-    background: #fdf6e3;
-    border: 1px solid #f2e3b8;
+    background: var(--mau-vang);
+    border: 1px solid #f0c14b;
     border-radius: 6px;
     font-size: 14px;
 }
 
 .thanh-muc span::before {
     content: "• ";
-    color: #C62828;
+    color: var(--color-2);
     font-weight: bold;
 }
 
@@ -129,7 +138,7 @@ body {
     min-height: 190px;
 }
 
-.hop-bai-tap .dẫn {
+.hop-bai-tap .dan-nhap {
     margin: 0 0 24px;
     font-size: 14px;
     color: #444;
@@ -150,7 +159,7 @@ body {
     margin: 0;
     font-size: 17px;
     font-weight: bold;
-    color: #C62828;
+    color: var(--color-2);
 }
 
 /* ---------- Vùng 4: Quảng cáo ---------- */
@@ -158,7 +167,7 @@ body {
     grid-area: qc;
     padding: 14px 12px;
     background: #fafafa;
-    border-left: 1px solid #eeeeee;
+    border-left: 1px solid var(--color-3);
     display: flex;
     flex-direction: column;
     gap: 14px;
@@ -186,14 +195,14 @@ body {
         width: 100%;
     }
 
-    .banner {
+    header.banner {
         flex-direction: column;
         text-align: center;
     }
 
     .qc {
         border-left: none;
-        border-top: 1px solid #eeeeee;
+        border-top: 1px solid var(--color-3);
         flex-direction: row;
         justify-content: center;
     }
@@ -201,4 +210,10 @@ body {
     .qc img {
         width: 46%;
     }
+}
+
+/* Chế độ tối theo cài đặt hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  body { background-color: #121212; color: #e8e8e8; }
+  img { opacity: 0.92; }
 }

@@ -1,3 +1,10 @@
+:root {
+  --color-1: #1565c0;
+  --color-2: #ffffff;
+  --color-3: #c62828;
+  --color-4: #cccccc;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -27,8 +34,8 @@ body {
 /* Tờ lịch bloc: 4 dòng thông tin căn giữa */
 .to-lich {
     padding: 18px 12px 20px;
-    background: #ffffff;
-    border: 1px solid #cccccc;
+    background: var(--color-2);
+    border: 1px solid var(--color-4);
     border-radius: 6px;
     text-align: center;
     line-height: 1.25;
@@ -36,25 +43,25 @@ body {
 
 .to-lich .nam {
     font-size: 14px;
-    color: #c62828;
+    color: var(--color-3);
     letter-spacing: 1px;
 }
 
 .to-lich .thang {
     font-size: 18px;
-    color: #1565c0;
+    color: var(--color-1);
 }
 
 .to-lich .ngay {
     font-size: 52px;
     font-weight: bold;
-    color: #c62828;
+    color: var(--color-3);
     line-height: 1.1;
 }
 
 .to-lich .thu {
     font-size: 18px;
-    color: #1565c0;
+    color: var(--color-1);
 }
 
 /* Dòng lời chào theo buổi */
@@ -62,7 +69,7 @@ body {
     margin: 16px 0;
     font-size: 17px;
     font-style: italic;
-    color: #c62828;
+    color: var(--color-3);
     text-align: center;
 }
 
@@ -74,7 +81,7 @@ body {
     justify-content: center;
     flex-wrap: wrap;
     padding: 12px;
-    border: 2px solid #1565c0;
+    border: 2px solid var(--color-1);
     border-radius: 8px;
 }
 
@@ -98,13 +105,13 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     text-align: center;
     color: #222222;
-    background: #ffffff;
-    border: 1px solid #cccccc;
+    background: var(--color-2);
+    border: 1px solid var(--color-4);
     border-radius: 5px;
 }
 
 .nhom-o input:focus {
-    border-color: #1565c0;
+    border-color: var(--color-1);
     outline: none;
     box-shadow: 0 0 0 2px rgba(21, 101, 192, 0.15);
 }
@@ -113,8 +120,8 @@ body {
     padding: 9px 16px;
     font-size: 14px;
     font-family: Arial, Helvetica, sans-serif;
-    color: #ffffff;
-    background: #1565c0;
+    color: var(--color-2);
+    background: var(--color-1);
     border: none;
     border-radius: 6px;
     line-height: 1.2;
@@ -124,4 +131,17 @@ body {
 
 .nut-in:hover {
     background: #0d47a1;
+}
+
+/* Thích ứng màn hình nhỏ */
+@media (max-width: 640px) {
+  body { padding: 12px; }
+  h1 { font-size: 1.5rem; }
+  img { max-width: 100%; height: auto; }
+}
+
+/* Chế độ tối theo cài đặt hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  body { background-color: #121212; color: #e8e8e8; }
+  img { opacity: 0.92; }
 }

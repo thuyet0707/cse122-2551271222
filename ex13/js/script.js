@@ -33,11 +33,11 @@ function capNhat() {
 
 // Lời chào thay đổi theo buổi trong ngày
 function capNhatLoiChao(gio) {
-    let loiChao = "Chào buổi tối";
+    let loiChao = "Chào buổi tối!";
     if (gio < 12) {
-        loiChao = "Chào buổi sáng";
+        loiChao = "Chào buổi sáng!";
     } else if (gio <= 17) {
-        loiChao = "Chào buổi chiều";
+        loiChao = "Chào buổi chiều!";
     }
     if (oLoiChao.textContent !== loiChao) {
         oLoiChao.textContent = loiChao;

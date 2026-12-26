@@ -1,3 +1,10 @@
+:root {
+  --color-1: #e5e7eb;
+  --color-2: #111827;
+  --color-3: #022c22;
+  --color-4: #4ade80;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -9,7 +16,7 @@ body {
     align-items: center;
     justify-content: center;
     padding: 30px 16px;
-    background: #e5e7eb;
+    background: var(--color-1);
     font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -18,7 +25,7 @@ body {
     width: 320px;
     max-width: 100%;
     padding: 16px;
-    background: #111827;
+    background: var(--color-2);
     border-radius: 16px;
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
 }
@@ -27,10 +34,10 @@ body {
 .man-hinh {
     padding: 14px 16px;
     margin-bottom: 14px;
-    background: #022c22;
+    background: var(--color-3);
     border-radius: 10px;
     font-family: "Courier New", Courier, monospace;
-    color: #4ade80;
+    color: var(--color-4);
     text-align: right;
     overflow: hidden;
 }
@@ -49,7 +56,7 @@ body {
     word-break: break-all;
 }
 
-/* Bàn phím lưới 4 cột */
+/* Bàn phím lưới 4 cột × 5 hàng */
 .ban-phim {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -66,6 +73,11 @@ body {
     transition: filter 0.15s, transform 0.08s;
 }
 
+.nut:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 2px;
+}
+
 .nut:hover {
     filter: brightness(1.15);
 }
@@ -78,11 +90,6 @@ body {
     background: #25313f;
 }
 
-/* Nút 0 kéo dài 2 cột */
-.nut-khong {
-    grid-column: span 2;
-}
-
 .nut-phep {
     background: #0d6efd;
 }
@@ -93,4 +100,17 @@ body {
 
 .nut-bang {
     background: #16a34a;
+}
+
+/* Thích ứng màn hình nhỏ */
+@media (max-width: 640px) {
+  body { padding: 12px; }
+  h1 { font-size: 1.5rem; }
+  img { max-width: 100%; height: auto; }
+}
+
+/* Chế độ tối theo cài đặt hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  body { background-color: #121212; color: #e8e8e8; }
+  img { opacity: 0.92; }
 }

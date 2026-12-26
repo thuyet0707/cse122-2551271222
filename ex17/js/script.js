@@ -9,6 +9,7 @@ const tbHoTen = document.getElementById("tbHoTen");
 const tbEmail = document.getElementById("tbEmail");
 const tbMatKhau = document.getElementById("tbMatKhau");
 const tbXacNhan = document.getElementById("tbXacNhan");
+const oThongBaoThanhCong = document.getElementById("tbThanhCong");
 
 // Biểu thức chính quy kiểm tra định dạng email
 const mauEmail = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/;
@@ -16,6 +17,8 @@ const mauEmail = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/;
 function hienThi(o, tb, hopLe, thongBao) {
     o.classList.remove("loi", "ok");
     tb.classList.remove("loi", "ok");
+
+    o.setAttribute("aria-invalid", hopLe ? "false" : "true");
 
     if (hopLe) {
         o.classList.add("ok");
@@ -94,7 +97,8 @@ frm.addEventListener("submit", function (e) {
     const kq4 = kiemTraXacNhan();
 
     if (kq1 && kq2 && kq3 && kq4) {
-        alert("Đăng ký thành công!");
+        oThongBaoThanhCong.hidden = false;
+        oThongBaoThanhCong.textContent = "✓ Đăng ký thành công! Thông tin của bạn đã được ghi nhận.";
         frm.reset();
         [oHoTen, oEmail, oMatKhau, oXacNhan].forEach(function (o) {
             o.classList.remove("loi", "ok");
