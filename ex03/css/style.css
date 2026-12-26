@@ -1,3 +1,10 @@
+:root {
+  --color-1: #0b3d5c;
+  --color-2: #7ec8e3;
+  --color-3: #0a5c8a;
+  --color-4: #ffffff;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -10,7 +17,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background: linear-gradient(180deg, #7ec8e3, #0a5c8a);
+  background: linear-gradient(180deg, var(--color-2), var(--color-3));
   font-family: "Times New Roman", Times, serif;
   padding: 24px;
 }
@@ -28,7 +35,7 @@ body {
 
 /* Tiêu đề chính */
 .bai-viet h1 {
-  color: #0b3d5c;
+  color: var(--color-1);
   text-align: center;
   font-size: 26px;
   margin-bottom: 18px;
@@ -36,8 +43,8 @@ body {
 
 /* 3. Đoạn dẫn nhập (Sapo) */
 .sapo {
-  background-color: #0b3d5c;
-  color: #FFFFFF;
+  background-color: var(--color-1);
+  color: var(--color-4);
   font-style: italic;
   font-size: 16px;
   line-height: 1.6;
@@ -70,7 +77,7 @@ body {
 
 /* Chữ cái đầu rơi (Drop Cap) phong cách báo chí */
 p.than-bai::first-letter {
-  color: #0b3d5c;
+  color: var(--color-1);
   font-size: 3rem;
   font-weight: bold;
   float: left;
@@ -87,4 +94,10 @@ p.than-bai::first-letter {
     max-width: 340px;
     margin: 0 auto 16px auto;
   }
+}
+
+/* Chế độ tối theo cài đặt hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  body { background-color: #121212; color: #e8e8e8; }
+  img { opacity: 0.92; }
 }

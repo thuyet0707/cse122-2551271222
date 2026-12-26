@@ -1,3 +1,11 @@
+:root {
+  --color-1: #ffffff;
+  --color-2: #1565c0;
+  --color-3: #eef4f8;
+  --color-4: #222222;
+  --color-5: #c62828;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -9,7 +17,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #eef4f8;
+  background-color: var(--color-3);
   font-family: "Times New Roman", Times, serif;
   padding: 24px;
 }
@@ -17,7 +25,7 @@ body {
 .bai-viet {
   width: 100%;
   max-width: 820px;
-  background-color: #FFFFFF;
+  background-color: var(--color-1);
   border-radius: 10px;
   padding: 28px 34px;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
@@ -25,7 +33,7 @@ body {
 
 /* 1. Tiêu đề chính 2 dòng */
 .bai-viet h1 {
-  color: #1565C0;
+  color: var(--color-2);
   font-size: 26px;
   text-align: center;
   text-transform: uppercase;
@@ -46,13 +54,18 @@ body {
   border-radius: 8px;
   margin: 16px 0;
   display: block;
+  transition: transform 0.3s ease;
+}
+
+.anh-banner:hover {
+  transform: scale(1.02);
 }
 
 /* 3 & 5. Các đoạn văn bản */
 .doan-van {
   font-size: 16px;
   line-height: 1.65;
-  color: #222222;
+  color: var(--color-4);
   text-align: justify;
   margin-bottom: 12px;
 }
@@ -63,8 +76,8 @@ body {
 
 /* 4. Thanh tiêu đề phụ nền xanh, chữ trắng căn phải */
 .tieu-de-phu {
-  background-color: #1565C0;
-  color: #FFFFFF;
+  background-color: var(--color-2);
+  color: var(--color-1);
   font-size: 15px;
   font-weight: bold;
   text-align: right;
@@ -74,10 +87,23 @@ body {
 
 /* 6. Chữ cái đầu đoạn văn Drop Cap màu đỏ */
 p.doan-van::first-letter {
-  color: #C62828;
+  color: var(--color-5);
   font-size: 3rem;
   font-weight: bold;
   float: left;
   line-height: 0.85;
   padding: 0.1rem 0.35rem 0 0;
+}
+
+/* Thích ứng màn hình nhỏ */
+@media (max-width: 640px) {
+  body { padding: 12px; }
+  h1 { font-size: 1.5rem; }
+  img { max-width: 100%; height: auto; }
+}
+
+/* Chế độ tối theo cài đặt hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  body { background-color: #121212; color: #e8e8e8; }
+  img { opacity: 0.92; }
 }

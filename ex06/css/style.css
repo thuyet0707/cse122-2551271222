@@ -1,3 +1,10 @@
+:root {
+  --color-1: #ffffff;
+  --color-2: #e65100;
+  --color-3: #faf3e0;
+  --color-4: #222222;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -10,7 +17,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #FAF3E0;
+  background-color: var(--color-3);
   font-family: "Times New Roman", Times, serif;
   padding: 24px;
 }
@@ -22,7 +29,7 @@ body {
 
 /* Tiêu đề chính màu cam đậm, căn giữa */
 .khung-trang h1 {
-  color: #E65100;
+  color: var(--color-2);
   font-size: 26px;
   text-align: center;
   margin-bottom: 22px;
@@ -45,7 +52,7 @@ body {
 /* Bảng dữ liệu gộp viền và đổ bóng nhẹ */
 table {
   width: 100%;
-  background-color: #FFFFFF;
+  background-color: var(--color-1);
   border-collapse: collapse;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
   font-size: 16px;
@@ -53,8 +60,8 @@ table {
 
 /* Hàng tiêu đề bảng (<thead>) */
 thead th {
-  background-color: #E65100;
-  color: #FFFFFF;
+  background-color: var(--color-2);
+  color: var(--color-1);
   font-weight: bold;
   padding: 9px 12px;
 }
@@ -62,13 +69,13 @@ thead th {
 /* Các ô dữ liệu trong <tbody> ngăn cách bởi đường kẻ ngang mảnh */
 tbody td {
   padding: 9px 12px;
-  color: #222222;
+  color: var(--color-4);
   border-bottom: 1px solid #E0D6C2;
 }
 
 /* Dòng lẻ nền trắng, dòng chẵn nền kem nhạt */
 tbody tr:nth-child(odd) {
-  background-color: #FFFFFF;
+  background-color: var(--color-1);
 }
 
 tbody tr:nth-child(even) {
@@ -95,4 +102,10 @@ tbody tr:nth-child(even) {
     max-width: 220px;
     margin: 0 auto;
   }
+}
+
+/* Chế độ tối theo cài đặt hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  body { background-color: #121212; color: #e8e8e8; }
+  img { opacity: 0.92; }
 }

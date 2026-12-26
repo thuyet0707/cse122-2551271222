@@ -1,3 +1,10 @@
+:root {
+  --color-1: #c8102e;
+  --color-2: #ffffff;
+  --color-3: #fbe3e8;
+  --color-4: #f4f4f4;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -9,7 +16,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #f4f4f4;
+  background-color: var(--color-4);
   font-family: "Times New Roman", Times, serif;
   padding: 24px;
 }
@@ -18,15 +25,15 @@ body {
 .khung-km {
   width: 100%;
   max-width: 860px;
-  background-color: #FFFFFF;
+  background-color: var(--color-2);
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
   overflow: hidden;
 }
 
 /* Dải tiêu đề chính (<header>) */
 header {
-  background-color: #C8102E;
-  color: #FFFFFF;
+  background-color: var(--color-1);
+  color: var(--color-2);
   padding: 14px;
   text-align: center;
 }
@@ -38,8 +45,8 @@ header h1 {
 
 /* Dải tiêu đề phụ (.dai-phu) */
 .dai-phu {
-  background-color: #FBE3E8;
-  color: #C8102E;
+  background-color: var(--color-3);
+  color: var(--color-1);
   font-weight: 700;
   font-size: 16px;
   padding: 7px;
@@ -81,7 +88,7 @@ header h1 {
 
 /* Tiêu đề từng mục kèm ô vuông hồng nhỏ phía trước */
 .muc h2 {
-  color: #C8102E;
+  color: var(--color-1);
   font-size: 16px;
   font-weight: bold;
   margin-bottom: 6px;
@@ -95,8 +102,8 @@ header h1 {
   display: inline-block;
   width: 10px;
   height: 10px;
-  background-color: #FBE3E8;
-  border: 1px solid #C8102E;
+  background-color: var(--color-3);
+  border: 1px solid var(--color-1);
   flex-shrink: 0;
 }
 
@@ -122,4 +129,10 @@ header h1 {
   .duong-ke-doc {
     display: none;
   }
+}
+
+/* Chế độ tối theo cài đặt hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  body { background-color: #121212; color: #e8e8e8; }
+  img { opacity: 0.92; }
 }

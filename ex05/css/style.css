@@ -1,3 +1,10 @@
+:root {
+  --color-1: #f9f6f7;
+  --color-2: #ffffff;
+  --color-3: #c2185b;
+  --color-4: #ffc0cb;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -9,7 +16,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #f9f6f7;
+  background-color: var(--color-1);
   font-family: "Times New Roman", Times, serif;
   padding: 24px;
 }
@@ -17,14 +24,14 @@ body {
 .khung-trang {
   width: 100%;
   max-width: 780px;
-  background-color: #FFFFFF;
+  background-color: var(--color-2);
   padding: 28px 36px;
   border-radius: 8px;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
 }
 
 .khung-trang h1 {
-  color: #C2185B;
+  color: var(--color-3);
   font-size: 26px;
   text-align: center;
   margin: 0 0 22px;
@@ -48,7 +55,7 @@ body {
 }
 
 h2.nhan-muc {
-  background-color: #FFCBCB;
+  background-color: var(--color-4);
   color: #000000;
   font-weight: bold;
   display: inline-block;
@@ -89,4 +96,10 @@ ul.ds-tron {
     max-width: 220px;
     margin: 0 auto;
   }
+}
+
+/* Chế độ tối theo cài đặt hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  body { background-color: #121212; color: #e8e8e8; }
+  img { opacity: 0.92; }
 }

@@ -7,6 +7,8 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <main>
+
 
   <article class="the-form">
     <header>
@@ -19,12 +21,12 @@
       <div class="dong-2-cot">
         <div class="nhom-nhap">
           <label for="ho-ten">Họ và tên</label>
-          <input type="text" id="ho-ten" name="ho-ten" value="Nguyễn Văn An" required>
+          <input type="text" id="ho-ten" name="ho-ten" required aria-required="true">
         </div>
 
         <div class="nhom-nhap">
           <label for="email">Email</label>
-          <input type="email" id="email" name="email" value="an.nv@tlu.edu.vn" required>
+          <input type="email" id="email" name="email" required aria-required="true">
         </div>
       </div>
 
@@ -32,7 +34,7 @@
       <div class="dong-2-cot">
         <div class="nhom-nhap">
           <label for="dien-thoai">Số điện thoại</label>
-          <input type="tel" id="dien-thoai" name="dien-thoai" value="0987 654 321">
+          <input type="tel" id="dien-thoai" name="dien-thoai">
         </div>
 
         <div class="nhom-nhap">
@@ -53,7 +55,7 @@
 
       <!-- Hàng 4: Hộp kiểm checkbox -->
       <div class="dong-checkbox">
-        <input type="checkbox" id="dong-y" name="dong-y" checked>
+        <input type="checkbox" id="dong-y" name="dong-y">
         <label for="dong-y">Tôi đồng ý nhận email phản hồi.</label>
       </div>
 
@@ -65,5 +67,7 @@
     </form>
   </article>
 
+
+  </main>
 </body>
 </html>

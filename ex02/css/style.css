@@ -1,3 +1,10 @@
+:root {
+  --color-1: #ffffff;
+  --color-2: #f4f4f4;
+  --color-3: #c9a227;
+  --color-4: #a8861b;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -9,7 +16,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #f4f4f4;
+  background-color: var(--color-2);
   font-family: "Times New Roman", Times, serif;
   padding: 20px;
 }
@@ -18,8 +25,8 @@ body {
 .banner {
   width: 100%;
   max-width: 820px;
-  background: linear-gradient(160deg, #C9A227, #A8861B);
-  color: #FFFFFF;
+  background: linear-gradient(160deg, var(--color-3), var(--color-4));
+  color: var(--color-1);
   padding: 28px 36px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   overflow: hidden;
@@ -28,7 +35,7 @@ body {
 /* Tiêu đề trích dẫn */
 .banner h1 {
   font-size: 26px;
-  color: #FFFFFF;
+  color: var(--color-1);
   text-align: center;
   text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
   margin-bottom: 20px;
@@ -68,4 +75,10 @@ body {
     max-width: 340px;
     margin: 0 auto 16px auto;
   }
+}
+
+/* Chế độ tối theo cài đặt hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  body { background-color: #121212; color: #e8e8e8; }
+  img { opacity: 0.92; }
 }

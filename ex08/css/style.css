@@ -1,3 +1,10 @@
+:root {
+  --color-1: #1668c1;
+  --color-2: #d9e2ec;
+  --color-3: #ffffff;
+  --color-4: #cbd5e1;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -19,20 +26,20 @@ body {
 .khung-cong-thong-tin {
   max-width: 960px;
   margin: 0 auto;
-  background-color: #FFFFFF;
-  border: 1px solid #d9e2ec;
+  background-color: var(--color-3);
+  border: 1px solid var(--color-2);
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
 }
 
 /* Tiêu đề cổng thông tin */
 .tieu-de-trang {
   padding: 16px 24px;
-  border-bottom: 1px solid #d9e2ec;
+  border-bottom: 1px solid var(--color-2);
   background-color: #f8fafc;
 }
 
 .tieu-de-trang h1 {
-  color: #1668C1;
+  color: var(--color-1);
   font-size: 24px;
   font-weight: bold;
 }
@@ -47,7 +54,7 @@ body {
 /* Menu dọc bên trái (<nav>) */
 .menu-chuyen-muc {
   background-color: #eef3f8;
-  border-right: 1px solid #d9e2ec;
+  border-right: 1px solid var(--color-2);
   padding: 16px 14px;
 }
 
@@ -69,7 +76,7 @@ body {
 
 .menu-chuyen-muc a {
   text-decoration: none;
-  color: #1668C1;
+  color: var(--color-1);
   font-size: 14px;
   font-weight: bold;
   display: block;
@@ -91,10 +98,10 @@ body {
   margin-bottom: 24px;
 }
 
-/* Thanh tiêu đề chuyên mục nền xanh #1668C1 chữ trắng */
+/* Thanh tiêu đề chuyên mục nền xanh var(--color-1) chữ trắng */
 .thanh-chuyen-muc {
-  background-color: #1668C1;
-  color: #FFFFFF;
+  background-color: var(--color-1);
+  color: var(--color-3);
   font-size: 15px;
   font-weight: bold;
   padding: 6px 12px;
@@ -108,7 +115,7 @@ body {
   gap: 16px;
   align-items: start;
   padding: 10px 0;
-  border-bottom: 1px dashed #cbd5e1;
+  border-bottom: 1px dashed var(--color-4);
 }
 
 .bai-ngan.khong-anh {
@@ -116,7 +123,7 @@ body {
 }
 
 .tom-tat h3 {
-  color: #1668C1;
+  color: var(--color-1);
   font-size: 15px;
   margin-bottom: 6px;
 }
@@ -132,7 +139,7 @@ body {
   width: 140px;
   height: 95px;
   object-fit: cover;
-  border: 1px solid #cbd5e1;
+  border: 1px solid var(--color-4);
   display: block;
 }
 
@@ -144,7 +151,7 @@ body {
 
 .ve-dau-trang a {
   font-size: 12.5px;
-  color: #1668C1;
+  color: var(--color-1);
   text-decoration: none;
 }
 
@@ -160,10 +167,16 @@ body {
 
   .menu-chuyen-muc {
     border-right: none;
-    border-bottom: 1px solid #d9e2ec;
+    border-bottom: 1px solid var(--color-2);
   }
 
   .bai-ngan {
     grid-template-columns: 1fr;
   }
+}
+
+/* Chế độ tối theo cài đặt hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  body { background-color: #121212; color: #e8e8e8; }
+  img { opacity: 0.92; }
 }
