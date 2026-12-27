@@ -12,7 +12,7 @@ thêm thư viện nào. Các bài từ `ex25` trở đi sử dụng **Bootstrap 
 | --- | --- |
 | Họ và tên | Trần Văn Thuyết |
 | Mã sinh viên | 2551271222 |
-| Lớp | 64KTPM1 |
+| Lớp | 67ANM1 |
 | Học phần | CSE122 — Phát triển ứng dụng Web cơ bản |
 | Repository | `cse122-2551271222` |
 
